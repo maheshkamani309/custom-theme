@@ -1,0 +1,16 @@
+{
+    "name": "block_hero_banner",
+    "title": "Hero Banner",
+    "description": "A custom block for the hero banner block.",
+    "style": [ "file:./block_hero_banner.css", "file:../../assets/css/dev-style.css" ],
+    "category": "layout",
+    "icon": "format-image",
+    "keywords": ["hero","banner"],
+    "acf": {
+        "mode": "preview",
+        "renderTemplate": "block_hero_banner.php"
+    },
+    "supports": {
+        "anchor": true
+    }
+}
